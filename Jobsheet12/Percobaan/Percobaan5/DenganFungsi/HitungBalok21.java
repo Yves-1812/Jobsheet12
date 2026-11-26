@@ -2,7 +2,7 @@ package Jobsheet12.Percobaan.Percobaan5.DenganFungsi;
 
 import java.util.Scanner;
 
-public class HitungBalokNoAbsen {
+public class HitungBalok21 {
     static int hitungLuas(int pjg, int lb) {
         int Luas = pjg * lb;
         return Luas;

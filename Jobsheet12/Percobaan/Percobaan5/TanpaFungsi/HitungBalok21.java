@@ -2,7 +2,7 @@ package Jobsheet12.Percobaan.Percobaan5.TanpaFungsi;
 
 import java.util.Scanner;
 
-public class HitungBalokNoAbsen {
+public class HitungBalok21 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         int p, l, t, L, vol;
