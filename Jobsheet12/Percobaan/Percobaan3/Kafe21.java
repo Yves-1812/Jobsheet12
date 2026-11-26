@@ -2,7 +2,7 @@ package Jobsheet12.Percobaan.Percobaan3;
 
 import java.util.Scanner;
 
-public class KafeNoAbsen {
+public class Kafe21 {
     public static void Menu(String namaPelanggan, boolean isMember) {
         System.out.println("Selamat datang, " + namaPelanggan + "!");
 
