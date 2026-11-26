@@ -2,7 +2,7 @@ package Jobsheet12.Tugas.Tugas3a;
 
 import java.util.Scanner;
 
-public class RekapLaundryNoAbsen {
+public class RekapLaundry21 {
     static Scanner sc = new Scanner(System.in);
 
     static void inputData(int[][] data, String[] namaLayanan, String[] namaHari) {

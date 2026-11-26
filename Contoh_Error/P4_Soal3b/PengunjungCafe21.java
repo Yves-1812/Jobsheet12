@@ -1,5 +1,5 @@
-public class PengunjungCafeNoAbsen {
-    static void daftarPengunjung(String... namaPengunjung, int nomorMeja) {
+public class PengunjungCafe21 {
+    static void daftarPengunjung(String... namaPengunjung, int... nomorMeja) {
         System.out.println("Daftar Nama Pengunjung:");
         for (String nama : namaPengunjung) {
             System.out.println("- " + nama);

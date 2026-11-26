@@ -2,7 +2,7 @@ package Jobsheet12.Tugas.Tugas1a;
 
 import java.util.Scanner;
 
-public class TabungKerucutNoAbsen {
+public class TabungKerucut21 {
     static double luasLingkaran(double r) {
         return Math.PI * r * r;
     }

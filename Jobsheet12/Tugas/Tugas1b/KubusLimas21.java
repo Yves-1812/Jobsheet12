@@ -2,7 +2,7 @@ package Jobsheet12.Tugas.Tugas1b;
 
 import java.util.Scanner;
 
-public class KubusLimasNoAbsen {
+public class KubusLimas21 {
     static int luasPersegi(int s) {
         return s * s;
     }

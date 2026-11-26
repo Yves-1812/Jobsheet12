@@ -1,6 +1,6 @@
 package Jobsheet12.Soal.Percobaan4.Soal2;
 
-public class PengunjungCafeNoAbsen {
+public class PengunjungCafe21 {
     static void daftarPengunjung(String... namaPengunjung) {
         System.out.println("Daftar Nama Pengunjung:");
         for (String nama : namaPengunjung) {

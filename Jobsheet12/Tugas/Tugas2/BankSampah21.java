@@ -2,7 +2,7 @@ package Jobsheet12.Tugas.Tugas2;
 
 import java.util.Scanner;
 
-public class BankSampahNoAbsen {
+public class BankSampah21 {
     static Scanner sc = new Scanner(System.in);
 
     static double[] inputSetoran(int n) {
